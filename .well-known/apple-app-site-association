@@ -1,0 +1,13 @@
+{
+  "applinks": {
+    "details": [
+      {
+        "appIDs": ["8M8QFS469N.com.mortenjorgensen.solitaire"],
+        "components": [
+          { "/": "/solitaire/challenge", "comment": "Challenge links open the app" },
+          { "/": "/solitaire/challenge/*", "comment": "Challenge links open the app" }
+        ]
+      }
+    ]
+  }
+}
